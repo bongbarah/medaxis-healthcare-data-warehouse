@@ -74,3 +74,17 @@ The `sql` folder contains:
 ## Project Outcome
 
 The project produced a PostgreSQL healthcare data warehouse containing eight related tables and 76,438 records. The structure provides a foundation for analysing hospital encounters, patients, diagnoses, laboratory results, observations and medication information.
+
+
+
+# MedAxis Project Evidence
+
+This folder contains screenshots showing the development and verification of the healthcare data warehouse.
+
+## Evidence included
+
+1. Entity Relationship Diagram (ERD).
+2. Final warehouse table row counts.
+3. Duplicate encounter ID checks.
+4. Missing discharge date checks.
+5. Impossible admission and discharge date checks.
