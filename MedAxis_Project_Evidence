@@ -1,1 +1,12 @@
 
+# MedAxis Project Evidence
+
+This folder contains screenshots showing the development and verification of the healthcare data warehouse.
+
+## Evidence included
+
+1. Entity Relationship Diagram (ERD).
+2. Final warehouse table row counts.
+3. Duplicate encounter ID checks.
+4. Missing discharge date checks.
+5. Impossible admission and discharge date checks.
